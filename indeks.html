@@ -1,0 +1,96 @@
+export default function StatistikWeb() { return ( <div className="min-h-screen bg-gray-100 p-6"> <div className="max-w-5xl mx-auto"> <div className="bg-white shadow-xl rounded-3xl p-8"> <h1 className="text-4xl font-bold text-center mb-4"> Website Simulasi Distribusi Poisson dan Geometri </h1>
+
+<p className="text-center text-gray-600 mb-10">
+        Media pembelajaran interaktif berbasis web untuk memahami distribusi peluang.
+      </p>
+
+      <div className="grid md:grid-cols-2 gap-6">
+        <div className="bg-blue-50 rounded-2xl p-6 shadow-md">
+          <h2 className="text-2xl font-semibold mb-3">
+            Distribusi Poisson
+          </h2>
+
+          <p className="text-gray-700 mb-4">
+            Distribusi Poisson digunakan untuk menghitung peluang banyaknya kejadian dalam suatu interval tertentu.
+          </p>
+
+          <div className="space-y-3">
+            <input
+              type="number"
+              placeholder="Masukkan nilai λ"
+              className="w-full border rounded-xl p-3"
+            />
+
+            <input
+              type="number"
+              placeholder="Masukkan nilai x"
+              className="w-full border rounded-xl p-3"
+            />
+
+            <button className="w-full bg-blue-500 text-white py-3 rounded-xl hover:bg-blue-600 transition">
+              Hitung Peluang
+            </button>
+          </div>
+
+          <div className="mt-5 bg-white rounded-xl p-4 border">
+            <h3 className="font-semibold mb-2">Rumus:</h3>
+            <p>P(X=x)= e^-λ λ^x / x!</p>
+          </div>
+        </div>
+
+        <div className="bg-green-50 rounded-2xl p-6 shadow-md">
+          <h2 className="text-2xl font-semibold mb-3">
+            Distribusi Geometri
+          </h2>
+
+          <p className="text-gray-700 mb-4">
+            Distribusi Geometri digunakan untuk menghitung peluang sukses pertama pada percobaan ke-x.
+          </p>
+
+          <div className="space-y-3">
+            <input
+              type="number"
+              placeholder="Masukkan nilai p"
+              className="w-full border rounded-xl p-3"
+            />
+
+            <input
+              type="number"
+              placeholder="Masukkan nilai x"
+              className="w-full border rounded-xl p-3"
+            />
+
+            <button className="w-full bg-green-500 text-white py-3 rounded-xl hover:bg-green-600 transition">
+              Hitung Peluang
+            </button>
+          </div>
+
+          <div className="mt-5 bg-white rounded-xl p-4 border">
+            <h3 className="font-semibold mb-2">Rumus:</h3>
+            <p>P(X=x)= (1-p)^x-1 . p</p>
+          </div>
+        </div>
+      </div>
+
+      <div className="mt-10 bg-yellow-50 rounded-2xl p-6 shadow-md">
+        <h2 className="text-2xl font-semibold mb-4">
+          Fitur Website
+        </h2>
+
+        <ul className="list-disc ml-6 space-y-2 text-gray-700">
+          <li>Simulasi distribusi Poisson</li>
+          <li>Simulasi distribusi Geometri</li>
+          <li>Perhitungan peluang otomatis</li>
+          <li>Tampilan sederhana dan interaktif</li>
+          <li>Dapat diakses melalui HP dan laptop</li>
+        </ul>
+      </div>
+
+      <div className="mt-10 text-center text-gray-500 text-sm">
+        Dibuat untuk media pembelajaran statistika distribusi peluang.
+      </div>
+    </div>
+  </div>
+</div>
+
+); }
